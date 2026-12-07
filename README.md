@@ -1,70 +1,41 @@
-# Getting Started with Create React App
+Ex06 BMI Calculator
+Date:
+AIM
+To develop a responsive and interactive Body Mass Index (BMI) Calculator using React that allows users to input their height and weight, and calculates their BMI to categorize their health status (e.g., Underweight, Normal, Overweight, Obese).
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+DESIGN STEPS
+STEP 1: Initialize React Project
+Create a new React app using create-react-app.
+Install React Router using:
+npm install react-router-dom
+STEP 2: Set Up Routing
+Create routing structure with react-router-dom:
 
-## Available Scripts
+Home route (/) – Intro or Navigation
+BMI Calculator route (/bmi)
+Result route (/result)
+STEP 3: Design the BMI Form Page
+Create a form to accept Height (in cm or m) and Weight (in kg).
+On form submit, navigate to the result page with entered values via URL query params or context/state.
+STEP 4: Handle Input Validation
+Check if height and weight are valid numbers.
+Optionally, show error messages for invalid inputs.
+STEP 5: Perform BMI Calculation
+In the result component:
+Extract height and weight from the route (URL or passed state).
+Apply the BMI formula:
+image​
 
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Convert height from cm to m if needed.
+STEP 6: Display Result
+Show calculated BMI.
+Show category based on BMI range:
+Underweight, Normal, Overweight, Obese, etc.
+STEP 7: Navigation Options
+Provide a button to go back to the BMI form to calculate again.
+STEP 8: Enhancements
+Add styling using CSS or Tailwind.
+PROGRAM
+OUTPUT
+RESULT
+The BMI Calculator successfully takes user input for height and weight, performs the BMI calculation in real-time using React state and event handling, and displays the BMI value along with the corresponding health category.
