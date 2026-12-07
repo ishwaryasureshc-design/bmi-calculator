@@ -1,5 +1,6 @@
 # Ex06 BMI Calculator
-# Date:
+# Date:07-12-26
+# reg no :212225240053
 # AIM
 To develop a responsive and interactive Body Mass Index (BMI) Calculator using React that allows users to input their height and weight, and calculates their BMI to categorize their health status (e.g., Underweight, Normal, Overweight, Obese).
 
